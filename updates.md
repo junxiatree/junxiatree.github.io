@@ -3,8 +3,15 @@
 ## 🌱 <i>what's been happening</i>
 
 <div class="post">
+  <div class="post-title">present a poster at CCN</div>
+  <div class="post-date">Aug 2026</div>
+  <div class="post-bar"></div>
+  <div>I presented a poster on <a href="https://cogcompneuro.github.io/ccneuro-hub/papers/501dee71-8305-51ad-986e-72e07af71f20/" style="color: #D2691E;"><i>Model-derived Minimal Image Pairs Predict Differential Responses in Human Scene-Selective Cortex</i></a> at the Conference on Cognitive Computational Neuroscience (CCN) 2026 in New York City, USA.
+</div>
+
+<div class="post">
   <div class="post-title">selected as an NSF SUSMED trainee!</div>
   <div class="post-date">Jun 2026</div>
   <div class="post-bar"></div>
-  <div>I have been selected as a trainee in the <a href="https://sites.gatech.edu/nsf-susmed/" style="color: #1B5E20;">NSF SUSMED Program</a>'s 3rd Cohort! The traineeship will cover my tuition and stipend for one year (2026-2027).
+  <div>I have been selected as a trainee in the <a href="https://sites.gatech.edu/nsf-susmed/" style="color: #D2691E;">NSF SUSMED Program</a>'s 3rd Cohort! The traineeship will cover my tuition and stipend for one year (2026-2027).
 </div>
