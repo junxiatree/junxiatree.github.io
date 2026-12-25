@@ -20,11 +20,11 @@ School of Psychological and Brain Sciences <br>
 <br clear="left">
 
 
-### 🧠 <i>what always fascinates me </i>
+#### 🧠 <i>what always fascinates me </i>
 I am curious about world and brain, and I enjoy connecting with people. <br>
 My research focuses on uncovering the computational principles underlying human cognition and brain, using computational models, neuroimaging, and behavioral experiments.
 
-### 🌳 <i>my journey so far </i>
+#### 🌳 <i>my journey so far </i>
 I grew up happily in Deyang, Sichuan Province, China. <br>
 I also enjoyed living in Beijing and Tokyo for several years each. <br>
 I have studied physics, economics, and brain sciences, and worked in STEAM education.
@@ -44,5 +44,5 @@ I have studied physics, economics, and brain sciences, and worked in STEAM educa
 <span class="d"></span> School of Psychological and Brain Sciences | <i>Georgia Institute of Technology, Atlanta, USA</i> <br>
 </div>
 
-### 🍵 <i>happy to chat </i>
+#### 🍵 <i>happy to chat </i>
 Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a> 🤗
