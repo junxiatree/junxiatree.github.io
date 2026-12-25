@@ -22,7 +22,7 @@ School of Psychological and Brain Sciences <br>
 
 #### 🧠 <i>what always fascinates me </i>
 I am curious about world and brain, and I enjoy connecting with people. <br>
-My research focuses on uncovering the computational principles underlying human cognition and brain, using computational models, neuroimaging, and behavioral experiments.
+My research focuses on uncovering computational principles underlying human cognition and brain, using computational models, neuroimaging, and behavioral experiments.
 
 #### 🌳 <i>my journey so far </i>
 I grew up happily in Deyang, Sichuan Province, China. <br>
