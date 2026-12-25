@@ -1,6 +1,6 @@
 ## Junxia Wang (王军霞）
 
-Hi👋 Welcome to my personal blog!
+Hi👋
 
 ### Biography
 ![Image] 
@@ -11,20 +11,13 @@ I am currently a research assistant in neuroscience at IRCN (International Resea
 ##### Expriences Glimpse
 ```markdown
 
-2014/09-2018/07 Peking University, Beijing, China
-                Majored in Physics at School of Physics
+2014 - 2018 Bachelor in Physics | School of Physics, Peking University, Beijing, China
+2016 - 2018 Minor in Economics | National School of Development, Peking University, Beijing, China
           
-2016/09-2018/07 Peking University, Beijing, China
-                Minored in Economics at National School of Development
+2018 - 2020 STEAM Educator
           
-2018/08-2019/06 Playnovate Company, Beijing, China
-                Mainly worked as a STEAM (Science, Technology, Engineering, the Arts and Mathematics) course designer and teacher
-                Took part in STEAM Teacher training program
-                Cooperated with Product Department and Market Department
-          
-2021/02-present IRCN, The University of Tokyo, Tokyo, Japan
-                Working as a research assistant in neuroscience
-                current lab website: [https://cailab-ircn.org/] (url)
+2021 - 2023 Research Assistant | International Research Center for Neurointelligence, The University of Tokyo, Tokyo, Japan
+2023 - 2025 Research Assistant | Center for Brain Science, RIKEN, Wako, Japan
 ```  
 
 
