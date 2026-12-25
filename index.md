@@ -20,7 +20,7 @@ I am currently fortunate to be mentored in brain science by <a href="https://sch
 #### 🌳 <i>my journey so far </i>
 I grew up happily in Deyang, Sichuan Province, China. <br>
 I also enjoyed living in Beijing and Tokyo for several years each. <br>
-I have studied physics, economics, and brain sciences, and worked in STEAM education.
+I have studied physics, economics, and brain sciences, and worked in STEAM education. <br>
 I am always grateful to my family, mentors, and friends who have supported me along the way. <br>
 
 <div class="journey" markdown="1">
