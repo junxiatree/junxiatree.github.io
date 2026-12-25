@@ -1,6 +1,6 @@
 {% include top.html %}
 
-## 🌱 <i>what I've been up to</i>
+## 🌱 <i>what's been happening</i>
 
 <div class="post">
   <div class="post-title">Selected as an NSF SUSMED Trainee!</div>
