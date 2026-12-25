@@ -6,7 +6,7 @@
   <div class="post-title">present a poster at CCN 2026</div>
   <div class="post-date">Aug 2026</div>
   <div class="post-bar"></div>
-  <div>I presented a poster on <a href="https://cogcompneuro.github.io/ccneuro-hub/papers/501dee71-8305-51ad-986e-72e07af71f20/" style="color: #D2691E;"><i>Model-derived Minimal Image Pairs Predict Differential Responses in Human Scene-Selective Cortex</i></a> at the Conference on Cognitive Computational Neuroscience (CCN) 2026 in New York City, USA.
+  <div>I presented a poster on <a href="https://cogcompneuro.github.io/ccneuro-hub/papers/501dee71-8305-51ad-986e-72e07af71f20/" style="color: #D2691E;"><i>Model-derived Minimal Image Pairs Predict Differential Responses in Human Scene-Selective Cortex</i></a> at the 9th Annual Conference on Cognitive Computational Neuroscience (CCN 2026) in New York City, USA.
 </div>
 
 
