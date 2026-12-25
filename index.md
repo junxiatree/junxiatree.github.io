@@ -30,7 +30,7 @@ I also enjoyed living in Beijing and Tokyo for several years each. <br>
 I have studied physics, economics, and brain sciences, and worked in STEAM education.
 
 I am always grateful to my family, mentors, and friends who have supported me along the way. <br>
-I am currently fortunate to be mentored in science by Dr. Bob Wilson, Dr. Hakwan Lau, and Dr. Qi Lin.
+I am currently fortunate to be mentored in science by <a href="https://scholar.google.com/citations?user=4LxikSIAAAAJ&hl=en&oi=ao">Dr. Bob Wilson</a>, <a href="https://scholar.google.com/citations?user=RGBSG7EAAAAJ&hl=en&oi=ao">Dr. Hakwan Lau</a>, and <a href="https://scholar.google.com/citations?user=GjaS5isAAAAJ&hl=en&oi=ao">Dr. Qi Lin</a>.
 
 <div class="journey" markdown="1">
 <strong class="d">2014 - 2018</strong> B.S. in Physics <br>
