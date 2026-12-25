@@ -5,6 +5,7 @@
   i { font-style: italic !important; }
   .inner { max-width: 900px !important; }
   .d { display: inline-block; width: 110px; }
+  .journey { font-size: 14px; }
 </style>
 
 # &nbsp; Junxia Wang
@@ -28,6 +29,7 @@ I grew up happily in Deyang, Sichuan Province, China. <br>
 I also enjoyed living in Beijing and Tokyo for several years each. <br>
 I have studied physics, economics, and brain sciences, and worked in STEAM education.
 
+<div class="journey" markdown="1">
 <strong class="d">2014 - 2018</strong> B.S. in Physics <br>
 <span class="d"></span> School of Physics | <i>Peking University, Beijing, China</i> <br>
 <strong class="d">2016 - 2018</strong> Minor in Economics <br>
@@ -40,6 +42,7 @@ I have studied physics, economics, and brain sciences, and worked in STEAM educa
 <span class="d"></span> Center for Brain Science | <i>RIKEN, Wako, Japan</i> <br>
 <strong class="d">2025 - Now</strong> Ph.D. Student <br>
 <span class="d"></span> School of Psychological and Brain Sciences | <i>Georgia Institute of Technology, Atlanta, USA</i> <br>
+</div>
 
 ### 🍵 <i>happy to chat </i>
 Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a> 🤗
