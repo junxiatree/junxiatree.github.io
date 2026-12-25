@@ -1,5 +1,5 @@
 {% include top.html %}
 
-# news
+# updates
 
 Write your text here.
