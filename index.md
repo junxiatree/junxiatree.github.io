@@ -34,7 +34,7 @@ I am always grateful to my family, mentors, and friends who have supported me al
 <span class="d"></span> International Research Center for Neurointelligence | <i>The University of Tokyo, Tokyo, Japan</i> <br>
 <strong class="d">2023 - 2025</strong> Research Assistant <br>
 <span class="d"></span> Center for Brain Science | <i>RIKEN, Wako, Japan</i> <br>
-<strong class="d">2025 - Now</strong> Ph.D. Student <br>
+<strong class="d">2025 - Now</strong> Ph.D. Student in Cognition and Brain Science<br>
 <span class="d"></span> School of Psychological and Brain Sciences | <i>Georgia Institute of Technology, Atlanta, USA</i> <br>
 </div>
 
