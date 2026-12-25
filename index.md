@@ -7,7 +7,7 @@
   .d { display: inline-block; width: 110px; }
 </style>
 
-# &emsp; Junxia Wang
+# &nbsp; Junxia Wang
 <img align="left" width="300" hspace="25" alt="j-round" src="https://github.com/user-attachments/assets/cf8078b8-29ea-4f6b-866a-685a6737240d" />
 
 Hi 👋  I am Junxia (军霞) <br>
