@@ -1,3 +1,11 @@
+<style>
+  #header_wrap, #footer_wrap { display: none; }
+  body, #main_content_wrap { background: #ffffff; border: none; }
+  img { margin-right: 25px !important; border: none !important; box-shadow: none !important; }
+  i { font-style: italic !important; }
+  .inner { max-width: 900px !important; }
+</style>
+
 # &emsp;&emsp; Junxia Wang
 <img align="left" width="300" hspace="25" alt="j-round" src="https://github.com/user-attachments/assets/cf8078b8-29ea-4f6b-866a-685a6737240d" />
 
