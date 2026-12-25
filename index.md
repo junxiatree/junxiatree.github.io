@@ -14,7 +14,8 @@ School of Psychological and Brain Sciences <br>
 
 #### 🧠 <i>what always fascinates me </i>
 I am curious about world and brain, and I enjoy connecting with people. <br>
-My research focuses on uncovering computational principles underlying human cognition and brain, using computational models, neuroimaging, and behavioral experiments. I am currently fortunate to be mentored in brain science by <a href="https://scholar.google.com/citations?user=4LxikSIAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Bob Wilson</a>, <a href="https://scholar.google.com/citations?user=RGBSG7EAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Hakwan Lau</a>, and <a href="https://scholar.google.com/citations?user=GjaS5isAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Qi Lin</a>.
+My research focuses on uncovering computational principles underlying human cognition and brain, using computational models, neuroimaging, and behavioral experiments. 
+I am currently fortunate to be mentored in brain science by <a href="https://scholar.google.com/citations?user=4LxikSIAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Bob Wilson</a>, <a href="https://scholar.google.com/citations?user=RGBSG7EAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Hakwan Lau</a>, and <a href="https://scholar.google.com/citations?user=GjaS5isAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Qi Lin</a>.
 
 #### 🌳 <i>my journey so far </i>
 I grew up happily in Deyang, Sichuan Province, China. <br>
