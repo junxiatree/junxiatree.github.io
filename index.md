@@ -42,4 +42,4 @@ I have studied physics, economics, and brain sciences, and worked in STEAM educa
 <span class="d"></span> School of Psychological and Brain Sciences | <i>Georgia Institute of Technology, Atlanta, USA</i> <br>
 
 ### 🍵 <i>happy to chat </i>
-Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a>
+Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a> 🤗
