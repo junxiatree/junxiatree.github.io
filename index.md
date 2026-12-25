@@ -1,54 +1,36 @@
-## Junxia Wang (王军霞）
+# &emsp;&emsp; Junxia Wang
+<img align="left" width="300" hspace="25" alt="j-round" src="https://github.com/user-attachments/assets/cf8078b8-29ea-4f6b-866a-685a6737240d" />
 
-Hi👋
+Hi 👋  I am Junxia (军霞) <br>
 
-### Biography
-![Image] 
+Ph.D. student in Cognition and Brain Science <br>
 
-I am currently a research assistant in neuroscience at IRCN (International Research Center for Neurointelligence) of the University of Tokyo, Japan. Previously, I received my Bachelor's degree in physics from Peking University, China and also minored in economics there.
-
-
-##### Expriences Glimpse
-```markdown
-
-2014 - 2018 Bachelor in Physics | School of Physics, Peking University, Beijing, China
-2016 - 2018 Minor in Economics | National School of Development, Peking University, Beijing, China
-          
-2018 - 2020 STEAM Educator
-          
-2021 - 2023 Research Assistant | International Research Center for Neurointelligence, The University of Tokyo, Tokyo, Japan
-2023 - 2025 Research Assistant | Center for Brain Science, RIKEN, Wako, Japan
-```  
+School of Psychological and Brain Sciences <br>
+<i>Georgia Institute of Technology, Atlanta, USA</i> <br>
+<br clear="left">
 
 
-##### current lab website
-[Cai Lab](https://cailab-ircn.org/)
+### 🧠 <i>what always fascinates me </i>
+I am curious about world and brain, and I enjoy connecting with people. <br>
+My research focuses on uncovering the computational principles underlying human cognition and brain, using computational modeling, neuroimaging, and behavioral experiments.
 
-##### email me
-junxia.neuro@gmail.com
+### 🌳 <i>my journey so far </i>
+I grew up happily in Deyang, Sichuan Province, China. <br>
+I also enjoyed living in Beijing and Tokyo for several years each. <br>
+I have studied physics, economics, and brain sciences, and worked in STEAM education.
 
+**2014 - 2018** &emsp; B.S. in Physics<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; School of Physics | <i>Peking University, Beijing, China</i> <br>
+**2016 - 2018** &emsp; Minor in Economics <br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; National School of Development | <i>Peking University, Beijing, China</i> <br>
+**2018 - 2020** &emsp; STEAM Educator <br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; <i>Playnovate Company & Yi-lun Company, Beijing, China</i> <br>
+**2021 - 2023** &emsp; Research Assistant <br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; International Research Center for Neurointelligence | <i>The University of Tokyo, Tokyo, Japan</i> <br>
+**2023 - 2025** &emsp; Research Assistant <br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; Center for Brain Science | <i>RIKEN, Wako, Japan</i> <br>
+**2025 - Now** &emsp;&nbsp; Ph.D. Student <br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; School of Psychological and Brain Sciences | <i>Georgia Institute of Technology, Atlanta, USA</i> <br>
 
-# Header 1
-## Header 2
-### Header 3
-
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
-
-
-For more details see [Basic writing and formatting syntax](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/junxiatree/junxia.github.io/settings/pages). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://support.github.com/contact) and we’ll help you sort it out.
+### 🍵 <i>happy to chat </i>
+Feel free to send me an email: junxia.neuro@gmail.com !
