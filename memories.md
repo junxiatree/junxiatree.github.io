@@ -1,6 +1,6 @@
 {% include top.html %}
 
-## 📷 <i>2025, Tokyo</i>
+## 📷 <i style="color: #D2691E;">2025, Tokyo</i>
 
 <div class="memories">
   <div class="memory">
