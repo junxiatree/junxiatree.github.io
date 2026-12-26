@@ -10,7 +10,7 @@ Hi 👋  I am Junxia (军霞) <br>
 Ph.D. student in Cognition and Brain Science, <a href="https://d-r-b-o-b.github.io/" style="color: #1B5E20;">NRDlab</a><br>
 
 School of Psychological and Brain Sciences <br>
-Georgia Institute of Technology, <i>Atlanta, USA</i> <br>
+Georgia Institute of Technology, Atlanta, USA <br>
 <br clear="left">
 
 
@@ -26,17 +26,17 @@ I am always grateful to my family, mentors, and friends who have supported me al
 
 <div class="journey" markdown="1">
 <strong class="d">2014 - 2018</strong> B.S. in Physics <br>
-<span class="d"></span> School of Physics | Peking University, <i>Beijing, China</i> <br>
+<span class="d"></span> School of Physics | Peking University, Beijing, China <br>
 <strong class="d">2016 - 2018</strong> Minor in Economics <br>
-<span class="d"></span> National School of Development | Peking University, <i>Beijing, China</i> <br>
+<span class="d"></span> National School of Development | Peking University, Beijing, China <br>
 <strong class="d">2018 - 2020</strong> STEAM Educator <br>
-<span class="d"></span> Playnovate Company & Yi-lun Company, <i>Beijing, China</i> <br>
+<span class="d"></span> Playnovate Company & Yi-lun Company, Beijing, China <br>
 <strong class="d">2021 - 2023</strong> Research Assistant <br>
-<span class="d"></span> International Research Center for Neurointelligence | The University of Tokyo, <i>Tokyo, Japan</i> <br>
+<span class="d"></span> International Research Center for Neurointelligence | The University of Tokyo, Tokyo, Japan <br>
 <strong class="d">2023 - 2025</strong> Research Assistant <br>
-<span class="d"></span> Center for Brain Science | RIKEN, <i>Wako, Japan</i> <br>
+<span class="d"></span> Center for Brain Science | RIKEN, Wako, Japan <br>
 <strong class="d">2025 - Now</strong> Ph.D. Student in Cognition and Brain Science<br>
-<span class="d"></span> School of Psychological and Brain Sciences | Georgia Institute of Technology, <i>Atlanta, USA</i> <br>
+<span class="d"></span> School of Psychological and Brain Sciences | Georgia Institute of Technology, Atlanta, USA <br>
 </div>
 
 #### 🍵 <i>happy to chat </i>
