@@ -58,6 +58,8 @@
   </div>
 </div>
 
+
+
 <!-- comment: line 2 -->
 <div class="memories">
   <div class="memory">
@@ -67,9 +69,9 @@
   </div>
   
   <div class="memory">
-    <img src="https://github.com/user-attachments/assets/7edfd80c-80dd-4b9c-8409-b0e10befc005" alt="what the photo shows">
-    <div class="memory-text">enjoy the sakura season. cr: phay</div>
-    <div class="memory-date">Apr 2025. Rinshōin Temple.</div>
+    <img src="https://github.com/user-attachments/assets/cd2c1b7c-ddaf-4b26-b7d0-ba0301889e9f" alt="what the photo shows">
+    <div class="memory-text">enjoy the sakura season</div>
+    <div class="memory-date">Apr 2025. Ueno Park.</div>
   </div>
   
 </div>
