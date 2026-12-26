@@ -3,7 +3,7 @@
 ## 🗺️ <i>conferences</i>
 
 <div class="pub">
-  <div class="pub-title"><a href="https://cogcompneuro.github.io/ccneuro-hub/papers/501dee71-8305-51ad-986e-72e07af71f20/">Model-derived Minimal Image Pairs Predict Differential Responses in Human Scene-Selective Cortex</a></div>
+  <div class="pub-title">Model-derived Minimal Image Pairs Predict Differential Responses in Human Scene-Selective Cortex</div>
   <div><span class="me">Junxia Wang</span>, Mainak Deb, Haider Al-Tahan, Diego Garcia Cerdas, Iris Groen, Apurva Ratan Murty</div>
   <div class="pub-venue">CCN 2026 Extended Abstracts</div>
   <div class="pub-links">
