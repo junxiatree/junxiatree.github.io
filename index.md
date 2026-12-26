@@ -27,7 +27,7 @@ I am always grateful to my family, mentors, and friends who have supported me al
 <div class="journey" markdown="1">
 <strong class="d">2014 - 2018</strong> B.S. in Physics, minor in Economics <br>
 <span class="d"></span> Peking University, China <br>
-<strong class="d">2018 - 2020</strong> STEAM Educator <br>
+<strong class="d">2018 - 2021</strong> STEAM Educator <br>
 <strong class="d">2021 - 2025</strong> Research Assistant in Brain Science<br>
 <span class="d"></span> The University of Tokyo & RIKEN, Japan <br>
 <strong class="d">2025 - Now</strong> Ph.D. Student in Cognition and Brain Science<br>
