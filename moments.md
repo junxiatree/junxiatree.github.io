@@ -47,7 +47,7 @@
   
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/f17a5872-c29d-4593-924f-58e2759ef4cb" alt="what the photo shows">
-    <div class="memory-text"><i>Endless Summer</i>, my favorite flower. cr: kayo</div>
+    <div class="memory-text"><i>Endless Summer</i> with me. cr: kayo</div>
     <div class="memory-date">Jun 2025. The University of Tokyo.</div>
   </div>
   
