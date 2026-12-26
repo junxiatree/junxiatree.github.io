@@ -1,6 +1,6 @@
 {% include top.html %}
 
-## 🗺️ <i>conferences</i>
+## conferences
 
 <div class="pub">
   <div class="pub-title"><a href="https://cogcompneuro.github.io/ccneuro-hub/papers/501dee71-8305-51ad-986e-72e07af71f20/">Model-derived Minimal Image Pairs Predict Differential Responses in Human Scene-Selective Cortex</a></div>
