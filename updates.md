@@ -1,6 +1,6 @@
 {% include top.html %}
 
-## 🌱 <i>what's been happening</i>
+## 🌱 <i style="color: #D2691E;">what's been happening</i>
 
 <div class="post">
   <div class="post-title">my website is live</div>
