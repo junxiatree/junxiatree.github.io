@@ -14,11 +14,11 @@ Georgia Institute of Technology, Atlanta, USA <br>
 <br clear="left">
 
 
-#### 🧠 <i>what fascinates me </i>
+## 🧠 <i>what fascinates me </i>
 I am always curious about world and brain, and I enjoy connecting with people. <br>
 My research focuses on uncovering computational principles underlying human cognition and brain, using computational models, neuroimaging, and behavioral experiments. I am currently very fortunate to be mentored in science by <a href="https://scholar.google.com/citations?user=4LxikSIAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Bob Wilson</a>, <a href="https://scholar.google.com/citations?user=RGBSG7EAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Hakwan Lau</a>, and <a href="https://scholar.google.com/citations?user=GjaS5isAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Qi Lin</a>.
 
-#### 🌳 <i>my journey so far </i>
+## 🌳 <i>my journey so far </i>
 I grew up happily in Deyang, Sichuan Province, China. <br>
 I also enjoyed living in Beijing and Tokyo for several years each. <br>
 I have studied physics, economics, and brain sciences, and worked in STEAM education. <br>
@@ -35,7 +35,7 @@ I am always grateful to my family, friends, and mentors for their support, kindn
 <span class="d"></span> Georgia Institute of Technology, Atlanta, USA <br>
 </div>
 
-#### 🍵 <i>happy to chat </i>
+## 🍵 <i>happy to chat </i>
 Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a> or <a href="mailto:junxia.wang@gatech.edu" style="color: #1B5E20;">junxia.wang@gatech.edu</a> 🤗
 
 
