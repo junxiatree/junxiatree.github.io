@@ -26,13 +26,13 @@ I am always grateful to my family, friends, and mentors for their support, kindn
 
 <div class="journey" markdown="1">
 <strong class="d">2014 - 2018</strong> B.S. in Physics, Minor in Economics <br>
-<span class="d"></span> Peking University, China <br>
+<span class="d"></span> Peking University, Beijing, China <br>
 <strong class="d">2018 - 2020</strong> STEAM Educator <br>
-<span class="d"></span> Playnovate Company & Yilun Company, China <br>
+<span class="d"></span> Playnovate Company & Yilun Company, Beijing, China <br>
 <strong class="d">2021 - 2025</strong> Research Assistant in Brain Science<br>
-<span class="d"></span> The University of Tokyo & RIKEN, Japan <br>
+<span class="d"></span> The University of Tokyo & RIKEN, Tokyo, Japan <br>
 <strong class="d">2025 - Now</strong> Ph.D. Student in Cognition and Brain Science<br>
-<span class="d"></span> Georgia Institute of Technology, USA <br>
+<span class="d"></span> Georgia Institute of Technology, Atlanta, USA <br>
 </div>
 
 #### 🍵 <i>happy to chat </i>
