@@ -41,3 +41,8 @@ I am always grateful to my family, mentors, and friends who have supported me al
 
 #### 🍵 <i>happy to chat </i>
 Feel free to send me an email: <a href="mailto:junxia.wang@gatech.edu" style="color: #1B5E20;">junxia.wang@gatech.edu</a> 🤗
+
+
+<div style="text-align: center; margin-top: 40px;">
+  <a href="https://hits.sh/junxiatree.github.io/"><img alt="times people stopped by here" src="https://hits.sh/junxiatree.github.io.svg?label=times%20people%20stopped%20by%20here&color=D2691E&labelColor=1B5E20" style="display: inline-block; width: auto; padding: 0; margin: 0 !important;"></a>
+</div>
