@@ -23,7 +23,7 @@
   
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/612972b8-e6b3-4a88-8599-52f43814297c" alt="what the photo shows">
-    <div class="memory-text">get the best poster award for my first-ever poster</div>
+    <div class="memory-text">win best poster award for my first-ever poster</div>
     <div class="memory-date">Sep 2024. RIKEN, Japan.</div>
   </div>
 
