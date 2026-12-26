@@ -2,10 +2,6 @@
 
 ## 📷 <i style="color: #D2691E;">academia</i>
 
-<img width="3024" height="4032" alt="poster-reward" src="https://github.com/user-attachments/assets/612972b8-e6b3-4a88-8599-52f43814297c" />
-
-
-
 <div class="memories">
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/183d36b3-f46f-41fb-acd4-bef26296287a" alt="what the photo shows">
