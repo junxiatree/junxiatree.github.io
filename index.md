@@ -25,7 +25,7 @@ I have studied physics, economics, and brain sciences, and worked in STEAM educa
 I am always grateful to my family, mentors, and friends who have supported me along the way. <br>
 
 <div class="journey" markdown="1">
-<strong class="d">2014 - 2018</strong> B.S. in Physics, minor in Economics <br>
+<strong class="d">2014 - 2018</strong> B.S. in Physics, Minor in Economics <br>
 <span class="d"></span> Peking University, China <br>
 <strong class="d">2018 - 2021</strong> STEAM Educator <br>
 <strong class="d">2021 - 2025</strong> Research Assistant in Brain Science<br>
