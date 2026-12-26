@@ -2,9 +2,6 @@
 
 ## 📷 <i>2025, Tokyo</i>
 
-<img width="3024" height="4032" alt="IMG_8062" src="https://github.com/user-attachments/assets/247cf7b7-10e9-4bc3-9015-108684db4350" />
-
-
 <div class="memories">
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/27ec23b5-2de8-4bce-b8f9-c0dc68b1c976" alt="what the photo shows">
