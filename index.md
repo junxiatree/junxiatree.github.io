@@ -40,7 +40,7 @@ I am always grateful to my family, mentors, and friends who have supported me al
 </div>
 
 #### 🍵 <i>happy to chat </i>
-Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a> 🤗
+Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a> or <a href="mailto:junxia.wang@gatech.edu" style="color: #1B5E20;">junxia.wang@gatech.edu</a> 🤗
 
 
 <div style="text-align: center; margin-top: 40px;">
