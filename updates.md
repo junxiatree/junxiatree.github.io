@@ -6,7 +6,7 @@
   <div class="post-title">my website is live</div>
   <div class="post-date">Dec 2026</div>
   <div class="post-bar"></div>
-  <div>I made my first-ever website on Christmas Day, and you are looking at it! 🎄</div>
+  <div>I made my first-ever website on Christmas, and you are looking at it! 🎄</div>
 </div>
 
 
