@@ -6,7 +6,7 @@
   <div class="post-title">coordinate Brown Bag in PBS</div>
   <div class="post-date">Aug 2026</div>
   <div class="post-bar"></div>
-  <div>For the coming year, I am leading the coordination of CBS/ADA Brown Bag, a weekly student-focused lunch seminar in the School of Psychological and Brain Sciences, together with a wonderful team: Dr. Brown Thackery (PI), Yinqi Huang (PhD student), and Liam Hart (PhD student). Come join us!</div>
+  <div>For the coming year, I am leading the coordination of CBS/ADA Brown Bag, a weekly student-focused lunch seminar in the School of Psychological and Brain Sciences, together with Thackery (PI), Yinqi, and Liam. Come join us!</div>
 </div>
 
 
