@@ -1,6 +1,34 @@
 {% include top.html %}
 
-## 📷 <i style="color: #D2691E;">2025, Tokyo</i>
+## 📷 <i style="color: #D2691E;">academia</i>
+
+<img width="3024" height="4032" alt="poster-reward" src="https://github.com/user-attachments/assets/612972b8-e6b3-4a88-8599-52f43814297c" />
+
+
+
+<div class="memories">
+  <div class="memory">
+    <img src="https://github.com/user-attachments/assets/183d36b3-f46f-41fb-acd4-bef26296287a" alt="what the photo shows">
+    <div class="memory-text">present a poster at CCN</div>
+    <div class="memory-date">Aug 2026. New York, USA.</div>
+  </div>
+  
+  <div class="memory">
+    <img src="https://github.com/user-attachments/assets/ff2598ce-e6d6-4f76-af8c-e452e8934335" alt="what the photo shows">
+    <div class="memory-text">present a poster at RIKEN CBS Retreat</div>
+    <div class="memory-date">Nov 2024. Gotemba, Japan.</div>
+  </div>
+  
+  <div class="memory">
+    <img src="https://github.com/user-attachments/assets/612972b8-e6b3-4a88-8599-52f43814297c" alt="what the photo shows">
+    <div class="memory-text">get best poster award for my first-ever poster</div>
+    <div class="memory-date">Sep 2024. RIKEN, Japan.</div>
+  </div>
+
+</div>
+
+
+## 📷 <i style="color: #1B5E20;">2025, Tokyo</i>
 
 <div class="memories">
   <div class="memory">
