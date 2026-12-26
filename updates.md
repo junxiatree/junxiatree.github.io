@@ -3,6 +3,14 @@
 ## 🌱 <i>what's been happening</i>
 
 <div class="post">
+  <div class="post-title">my website is live</div>
+  <div class="post-date">Dec 2026</div>
+  <div class="post-bar"></div>
+  <div>I made my first-ever website on Christmas Day, and you are looking at it! 🎄</div>
+</div>
+
+
+<div class="post">
   <div class="post-title">coordinate Brown Bag in PBS</div>
   <div class="post-date">Aug 2026</div>
   <div class="post-bar"></div>
