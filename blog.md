@@ -2,4 +2,4 @@
 
 # blog
 
-Write your text here.
+Coming soon... I will share my favorite coffee shops in Tokyo...
