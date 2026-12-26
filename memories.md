@@ -5,13 +5,13 @@
 <div class="memories">
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/183d36b3-f46f-41fb-acd4-bef26296287a" alt="what the photo shows">
-    <div class="memory-text">present my poster at CCN 2026</div>
+    <div class="memory-text">present a poster at CCN 2026</div>
     <div class="memory-date">Aug 2026. New York City, USA.</div>
   </div>
   
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/ff2598ce-e6d6-4f76-af8c-e452e8934335" alt="what the photo shows">
-    <div class="memory-text">present my poster at RIKEN CBS Retreat 2024</div>
+    <div class="memory-text">present a poster at RIKEN CBS Retreat 2024</div>
     <div class="memory-date">Nov 2024. Gotemba, Japan.</div>
   </div>
   
