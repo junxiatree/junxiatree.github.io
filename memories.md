@@ -5,7 +5,7 @@
 <div class="memories">
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/27ec23b5-2de8-4bce-b8f9-c0dc68b1c976" alt="what the photo shows">
-    <div class="memory-text">Dear Kayo and I are hanging out</div>
+    <div class="memory-text">dear Kayo and I are hanging out</div>
     <div class="memory-date">Jun 2025. Kyu-Furukawa Gardens.</div>
   </div>
   
