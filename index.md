@@ -22,7 +22,7 @@ My research focuses on uncovering computational principles underlying human cogn
 I grew up happily in Deyang, Sichuan Province, China. <br>
 I also enjoyed living in Beijing and Tokyo for several years each. <br>
 I have studied physics, economics, and brain sciences, and worked in STEAM education. <br>
-I am always grateful to my family, mentors, and friends who have supported me along the way. <br>
+I am always grateful to my family, mentors, and friends for their support, kindness, and love throughout my journey. 💚💛 <br>
 
 <div class="journey" markdown="1">
 <strong class="d">2014 - 2018</strong> B.S. in Physics, Minor in Economics <br>
