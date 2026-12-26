@@ -25,18 +25,13 @@ I have studied physics, economics, and brain sciences, and worked in STEAM educa
 I am always grateful to my family, mentors, and friends who have supported me along the way. <br>
 
 <div class="journey" markdown="1">
-<strong class="d">2014 - 2018</strong> B.S. in Physics <br>
-<span class="d"></span> School of Physics | Peking University, Beijing, China <br>
-<strong class="d">2016 - 2018</strong> Minor in Economics <br>
-<span class="d"></span> National School of Development | Peking University, Beijing, China <br>
+<strong class="d">2014 - 2018</strong> B.S. in Physics, minor in Economics <br>
+<span class="d"></span> Peking University, China <br>
 <strong class="d">2018 - 2020</strong> STEAM Educator <br>
-<span class="d"></span> Playnovate Company & Yi-lun Company, Beijing, China <br>
-<strong class="d">2021 - 2023</strong> Research Assistant <br>
-<span class="d"></span> International Research Center for Neurointelligence | The University of Tokyo, Tokyo, Japan <br>
-<strong class="d">2023 - 2025</strong> Research Assistant <br>
-<span class="d"></span> Center for Brain Science | RIKEN, Wako, Japan <br>
+<strong class="d">2021 - 2025</strong> Research Assistant in Brain Science<br>
+<span class="d"></span> The University of Tokyo & RIKEN, Japan <br>
 <strong class="d">2025 - Now</strong> Ph.D. Student in Cognition and Brain Science<br>
-<span class="d"></span> School of Psychological and Brain Sciences | Georgia Institute of Technology, Atlanta, USA <br>
+<span class="d"></span> Georgia Institute of Technology, USA <br>
 </div>
 
 #### 🍵 <i>happy to chat </i>
