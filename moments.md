@@ -62,7 +62,7 @@
 <div class="memories">
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/5cf886d4-069d-431f-b725-1c8d83e7fcc3" alt="what the photo shows">
-    <div class="memory-text">sit on the ground and play with camera. cr: jason</div>
+    <div class="memory-text">sit on the ground and play with camera. cr: haojiong</div>
     <div class="memory-date">Apr 2025. Shōun-ji Temple.</div>
   </div>
   
