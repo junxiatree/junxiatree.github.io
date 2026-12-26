@@ -40,5 +40,5 @@ Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="co
 
 
 <div style="text-align: center; margin-top: 40px;">
-  <a href="https://hits.sh/junxiatree.github.io/home/"><img alt="times people stopped by here" src="https://hits.sh/junxiatree.github.io/home.svg?label=times%20people%20stopped%20by%20here&color=D2691E&labelColor=1B5E20" style="display: inline-block; width: auto; padding: 0; margin: 0 !important;"></a>
+  <a href="https://hits.sh/junxiatree.github.io/home2/"><img alt="times people stopped by here" src="https://hits.sh/junxiatree.github.io/home2.svg?label=times%20people%20stopped%20by%20here&color=D2691E&labelColor=1B5E20" style="display: inline-block; width: auto; padding: 0; margin: 0 !important;"></a>
 </div>
