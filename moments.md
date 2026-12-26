@@ -47,7 +47,7 @@
   
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/f17a5872-c29d-4593-924f-58e2759ef4cb" alt="what the photo shows">
-    <div class="memory-text"><i>Endless Summer</i>, my favorite flower</div>
+    <div class="memory-text"><i>Endless Summer</i>, my favorite flower. cr: kayo</div>
     <div class="memory-date">Jun 2025. The University of Tokyo.</div>
   </div>
   
@@ -58,3 +58,18 @@
   </div>
 </div>
 
+<!-- comment: line 2 -->
+<div class="memories">
+  <div class="memory">
+    <img src="https://github.com/user-attachments/assets/5cf886d4-069d-431f-b725-1c8d83e7fcc3" alt="what the photo shows">
+    <div class="memory-text">sit on the ground and play with camera. cr: jason</div>
+    <div class="memory-date">Apr 2025. Shōun-ji Temple.</div>
+  </div>
+  
+  <div class="memory">
+    <img src="https://github.com/user-attachments/assets/7edfd80c-80dd-4b9c-8409-b0e10befc005" alt="what the photo shows">
+    <div class="memory-text">enjoy the sakura season. cr: phay</div>
+    <div class="memory-date">Apr 2025. Rinshōin Temple.</div>
+  </div>
+  
+</div>
