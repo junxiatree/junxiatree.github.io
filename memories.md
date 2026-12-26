@@ -8,6 +8,12 @@
     <div class="memory-text">present a poster at CCN 2026</div>
     <div class="memory-date">Aug 2026. New York City, USA.</div>
   </div>
+
+    <div class="memory">
+    <img src="https://github.com/user-attachments/assets/346d8dd2-accf-4c44-828e-c0d1ec9b1e1b" alt="what the photo shows">
+    <div class="memory-text">give a talk at Brown Bag</div>
+    <div class="memory-date">Mar 2026. Georgia Tech, USA.</div>
+  </div>
   
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/ff2598ce-e6d6-4f76-af8c-e452e8934335" alt="what the photo shows">
