@@ -23,7 +23,7 @@
   
   <div class="memory">
     <img src="https://github.com/user-attachments/assets/247cf7b7-10e9-4bc3-9015-108684db4350" alt="what the photo shows">
-    <div class="memory-text">fall in love with this temple on my first visit</div>
+    <div class="memory-text">fall in love with it on my first visit</div>
     <div class="memory-date">Jun 2025. Jindaiji Temple.</div>
   </div>
 </div>
