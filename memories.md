@@ -2,7 +2,7 @@
 
 {% include top.html %}
 
-## 📷 <i>memories, Tokyo</i>
+## 📷 <i>2025, Tokyo</i>
 
 <img width="2268" height="3024" alt="IMG_7902" src="https://github.com/user-attachments/assets/27ec23b5-2de8-4bce-b8f9-c0dc68b1c976" />
 
