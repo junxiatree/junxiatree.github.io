@@ -14,7 +14,7 @@
   <div class="post-title">coordinate Brown Bag in PBS</div>
   <div class="post-date">Aug 2026</div>
   <div class="post-bar"></div>
-  <div>For the coming year, I am leading the coordination of CBS/ADA Brown Bag, a weekly student-focused lunch seminar in the School of Psychological and Brain Sciences, together with Thackery (PI), Yinqi, and Liam. Come join us!</div>
+  <div>For the coming year, I am leading the coordination of CBS/ADA Brown Bag, a weekly student-focused lunch seminar in the School of Psychological and Brain Sciences, together with Thackery (PI), Yinqi, and Liam. </div>
 </div>
 
 
@@ -30,5 +30,5 @@
   <div class="post-title">selected as an NSF SUSMED trainee</div>
   <div class="post-date">Jun 2026</div>
   <div class="post-bar"></div>
-  <div>I have been selected as a trainee in the <a href="https://sites.gatech.edu/nsf-susmed/" style="color: #D2691E;">NSF SUSMED Program</a>'s 3rd Cohort at Georgia Institute of Technology! The NSF SUSMED traineeship will cover my tuition and stipend for one year, from Fall 2026 to Summer 2027.</div>
+  <div>I have been selected as a trainee in the <a href="https://sites.gatech.edu/nsf-susmed/" style="color: #D2691E;">NSF SUSMED Program</a>'s 3rd Cohort! The NSF SUSMED traineeship will cover my tuition and stipend for one year, from Fall 2026 through Summer 2027.</div>
 </div>
