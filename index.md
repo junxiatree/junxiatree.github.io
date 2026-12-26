@@ -1,7 +1,8 @@
 {% include top.html %}
 
 # &nbsp; Junxia Wang
-<img align="left" width="300" hspace="25" alt="j-round2" src="https://github.com/user-attachments/assets/88523380-5cb2-4903-9416-7113d19f8109" />
+<img align="left" width="300" hspace="25" alt="j-round" src="https://github.com/user-attachments/assets/b8bf5774-bdd5-47f8-9a6f-894df591257f" />
+
 
 
 Hi 👋  I am Junxia (军霞) <br>
