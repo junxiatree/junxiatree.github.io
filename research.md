@@ -23,7 +23,7 @@
 <span class="d"></span> Fall Undergraduate Neuroscience Symposium | INNS, Georgia Tech <br>
 <strong class="d">2026</strong> Peer reviewer <br>
 <span class="d"></span> CCN 2026, ACM CHI 2027<br>
-<strong class="d">2025 Fall, 2026 Spring</strong> Teaching assistant <br>
+<strong class="d">2025 - 2026 </strong> Teaching assistant: 2025 Fall, 2026 Spring <br>
 <span class="d"></span> Introduction to General Psychology | Georgia Tech<br>
 
 </div>
