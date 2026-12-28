@@ -17,13 +17,13 @@
 
 <div class="journey" markdown="1">
 
-<strong class="d">2026 - 2027</strong> Lead coordinator <br>
+<strong class="d">2026 - 2027</strong> Lead Coordinator <br>
 <span class="d"></span> Brown Bag | School of Psychological and Brain Sciences, Georgia Tech <br>
 <strong class="d">2026</strong> Judge <br>
 <span class="d"></span> Fall Undergraduate Neuroscience Symposium | INNS, Georgia Tech <br>
-<strong class="d">2026</strong> Peer reviewer <br>
+<strong class="d">2026</strong> Peer Reviewer <br>
 <span class="d"></span> CCN 2026, ACM CHI 2027<br>
-<strong class="d">2025 - 2026 </strong> Teaching assistant: 2025 Fall, 2026 Spring <br>
+<strong class="d">2025 - 2026 </strong> Teaching Assistant <br>
 <span class="d"></span> Introduction to General Psychology | Georgia Tech<br>
 
 </div>
