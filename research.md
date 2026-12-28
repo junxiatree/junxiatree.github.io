@@ -20,10 +20,10 @@
 <strong class="d">2026 - 2027</strong> Lead coordinator <br>
 <span class="d"></span> Brown Bag | School of Psychological and Brain Sciences, Georgia Tech <br>
 
-<strong class="d">2026</strong> Peer reviewer <br>
-<span class="d"></span> CCN 2026, ACM CHI 2027<br>
-
 <strong class="d">2026</strong> Judge <br>
 <span class="d"></span> Fall Undergraduate Neuroscience Symposium | INNS, Georgia Tech <br>
+
+<strong class="d">2026</strong> Peer reviewer <br>
+<span class="d"></span> CCN 2026, ACM CHI 2027<br>
 
 </div>
