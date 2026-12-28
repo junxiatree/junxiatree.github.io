@@ -19,7 +19,7 @@ I am always curious to understand world and brain, and I enjoy connecting with p
 My research focuses on uncovering computational principles underlying human brain and cognition, using computational models, neuroimaging, and behavioral experiments. I am currently very fortunate to be mentored in science by <a href="https://scholar.google.com/citations?user=4LxikSIAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Bob Wilson</a>, <a href="https://scholar.google.com/citations?user=RGBSG7EAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Hakwan Lau</a>, and <a href="https://scholar.google.com/citations?user=GjaS5isAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Qi Lin</a>. <br>
 
 #### 🌳 <i>my journey so far </i>
-I grew up happily in Deyang, Sichuan Province, China. I also enjoyed living in Beijing and Tokyo for several years each. <br>
+I grew up happily in Deyang, Sichuan, China, and later spent several wonderful years each in Beijing and Tokyo. <br>
 I have studied physics, economics, and brain sciences, and worked in STEAM education. <br>
 I am always grateful to my family, friends, and mentors for their support, kindness, and love along the way. <br>
 
