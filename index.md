@@ -16,7 +16,7 @@ Georgia Institute of Technology, Atlanta, USA <br>
 
 #### 🧠 <i>what fascinates me </i>
 I am always curious to understand world and brain, and I enjoy connecting with people. "What I cannot create, I do not understand," as Richard Feynman put it. I believe that to <i>understand</i> is to <i>predict</i>, to <i>control</i>, and to <i>create</i>.<br>
-My research focuses on uncovering computational principles underlying human brain and cognition, using computational models, neuroimaging, and behavioral experiments. I am currently very fortunate to be mentored in science by <a href="https://scholar.google.com/citations?user=4LxikSIAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Bob Wilson</a>, <a href="https://scholar.google.com/citations?user=RGBSG7EAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Hakwan Lau</a>, and <a href="https://scholar.google.com/citations?user=GjaS5isAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Dr. Qi Lin</a>. <br>
+My research focuses on uncovering computational principles underlying human brain and cognition, using computational models, neuroimaging, and behavioral experiments. I am currently very fortunate to be mentored in science by <a href="https://scholar.google.com/citations?user=4LxikSIAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Bob Wilson</a>, <a href="https://scholar.google.com/citations?user=RGBSG7EAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Hakwan Lau</a>, and <a href="https://scholar.google.com/citations?user=GjaS5isAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Qi Lin</a>. <br>
 
 #### 🌳 <i>my journey so far </i>
 I grew up happily in Deyang, Sichuan, China, and later spent several wonderful years each in Beijing and Tokyo. <br>
