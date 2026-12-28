@@ -35,7 +35,6 @@ I am always grateful to my family, friends, and mentors for their support, kindn
 </div>
 
 #### 🍵 <i>happy to chat </i>
-Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a> or <a href="mailto:junxia.wang@gatech.edu" style="color: #1B5E20;">junxia.wang@gatech.edu</a> 🤗
-
-<iframe src="https://forms.gle/ZMoQ93Fon4uf5JXH8" width="100%" height="650" style="border: none;">Loading...</iframe>
-
+Feel free to send me an email: <a href="mailto:junxia.neuro@gmail.com" style="color: #1B5E20;">junxia.neuro@gmail.com</a> or <a href="mailto:junxia.wang@gatech.edu" style="color: #1B5E20;">junxia.wang@gatech.edu</a> 🤗 <br>
+or here:
+<a href="https://forms.gle/ZMoQ93Fon4uf5JXH8" target="_blank" style="display: inline-block; margin-top: 10px; padding: 6px 18px; border: 1px solid #1B5E20; border-radius: 4px; background: #1B5E20; color: #ffffff; font-size: 14px; text-decoration: none !important;">send me a quick message ☕️</a>
