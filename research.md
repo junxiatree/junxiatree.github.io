@@ -13,7 +13,7 @@
 </div>
 
 
-## academic service
+## teaching and service
 
 <div class="journey" markdown="1">
 
