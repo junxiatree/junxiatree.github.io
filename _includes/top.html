@@ -63,7 +63,7 @@
   <a href="/research">research</a>
   <a href="/updates">updates</a>
   <a href="/moments">moments</a>
-  <button type="button" id="mode" aria-label="switch dark mode">🌙</button>
+  <button type="button" id="mode" aria-label="switch dark mode">☀️</button>
 </div>
 <script>
   (function () {
@@ -75,7 +75,7 @@
       page.classList.toggle('dark', dark);
       button.textContent = dark ? '☀️' : '🌙';
     }
-    show(saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches);
+    show(saved !== 'light');
     button.addEventListener('click', function () {
       var dark = !page.classList.contains('dark');
       show(dark);
