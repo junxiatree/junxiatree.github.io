@@ -10,6 +10,7 @@ Hi 👋  I am Junxia (军霞) <br>
 Ph.D. student in Cognition and Brain Science, <a href="https://d-r-b-o-b.github.io/" style="color: #1B5E20;">NRDlab</a><br>
 
 School of Psychological and Brain Sciences <br>
+Center of Excellence in Computational Cognition <br>
 Georgia Institute of Technology, Atlanta, USA <br>
 <br clear="left">
 
