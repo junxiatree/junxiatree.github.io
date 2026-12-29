@@ -12,6 +12,7 @@
   .nav { position: absolute; top: 15px; right: 10px; }
   .nav a { display: inline-block; margin-left: 6px; padding: 3px 12px; border: 1px solid #144D27; border-radius: 16px; color: #144D27; font-size: 14px; text-decoration: none; }
   .nav a:hover { background: #144D27; color: #ffffff; }
+  .nav button { margin-left: 6px; padding: 3px 10px; border: 1px solid #144D27; border-radius: 16px; background: transparent; font-size: 14px; line-height: inherit; cursor: pointer; }
   .post { margin: 0 0 35px 0; max-width: 900px; }
   .post-title { font-size: 16px; font-weight: bold; line-height: 1.2; }
   .post-date { color: #888888; font-size: 14px; line-height: 1.2; margin: 3px 0 6px 0; }
@@ -33,9 +34,18 @@
   .memory-text { font-size: 13px; line-height: 1.4; }
   .memory-date { color: #888888; font-size: 13px; line-height: 1.4; }
   #main_content h2 { font-size: 24px !important; }
-  .chat { max-width: 450px; margin-top: 15px; }
-  .chat input, .chat textarea { display: block; width: 100%; box-sizing: border-box; margin-bottom: 10px; padding: 8px 12px; border: 1px solid #cccccc; border-radius: 8px; font-family: inherit; font-size: 14px; }
-  .chat button { padding: 5px 20px; border: 1px solid #1B5E20; border-radius: 16px; background: #1B5E20; color: #ffffff; font-family: inherit; font-size: 14px; cursor: pointer; }
+
+  /* dark mode */
+  html.dark body, html.dark #main_content_wrap { background: #16191A !important; color: #D6D6D6 !important; }
+  html.dark #main_content :is(h1, h2, h3, h4, p, li) { color: #D6D6D6; }
+  html.dark #main_content h2 { background: none; border-bottom: 1px dashed #4A5052; }
+  html.dark #main_content a, html.dark .nav button, html.dark .pub-venue, html.dark #main_content [style*="1B5E20"], html.dark #main_content [style*="144D27"], html.dark #main_content [style*="0B3D2E"] { color: #8CC79A !important; border-color: #8CC79A !important; }
+  html.dark .pub-title, html.dark #main_content .pub-title a, html.dark #main_content [style*="D2691E"] { color: #E8A06A !important; }
+  html.dark #main_content .pub-links > a, html.dark .pub-links summary { color: #D6D6D6 !important; border-color: #8A9092 !important; }
+  html.dark .pub-links > a:hover, html.dark .pub-links summary:hover { background: #2A2F31; }
+  html.dark #main_content .nav a:hover, html.dark #main_content .nav button:hover { background: #8CC79A; color: #16191A !important; }
+  html.dark .post-date, html.dark .memory-date { color: #A0A6A8; }
+  html.dark .post-bar { background: #8CC79A; }
 
   @media (max-width: 600px) {
     #main_content h1 { text-align: center; }
@@ -44,6 +54,7 @@
     span.d { display: none; }
     .nav { left: 10px; text-align: center; }
     .nav a { margin-left: 2px; padding: 3px 9px; font-size: 13px; }
+    .nav button { margin-left: 2px; padding: 3px 7px; font-size: 13px; }
     .memories { grid-template-columns: 1fr; }
   }
 </style>
@@ -52,4 +63,23 @@
   <a href="/research">research</a>
   <a href="/updates">updates</a>
   <a href="/moments">moments</a>
+  <button type="button" id="mode" aria-label="switch dark mode">🌙</button>
 </div>
+<script>
+  (function () {
+    var page = document.documentElement;
+    var button = document.getElementById('mode');
+    var saved = null;
+    try { saved = localStorage.getItem('mode'); } catch (error) {}
+    function show(dark) {
+      page.classList.toggle('dark', dark);
+      button.textContent = dark ? '☀️' : '🌙';
+    }
+    show(saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches);
+    button.addEventListener('click', function () {
+      var dark = !page.classList.contains('dark');
+      show(dark);
+      try { localStorage.setItem('mode', dark ? 'dark' : 'light'); } catch (error) {}
+    });
+  })();
+</script>
