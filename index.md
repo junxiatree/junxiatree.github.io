@@ -7,10 +7,11 @@
 
 Hi 👋  I am Junxia (军霞) <br>
 
-Ph.D. student in Cognition and Brain Science, <a href="https://d-r-b-o-b.github.io/" style="color: #1B5E20;">NRDlab</a><br>
+Ph.D. student in Cognition and Brain Science, <a href="https://d-r-b-o-b.github.io/" style="color: #1B5E20;">NRDlab</a>
+(PI: <a href="https://scholar.google.com/citations?user=4LxikSIAAAAJ&hl=en&oi=ao" style="color: #1B5E20;">Bob Wilson</a>)<br>
 
-School of Psychological and Brain Sciences <br>
-Center of Excellence in Computational Cognition <br>
+<a href="https://psychology.gatech.edu/" style="color: #1B5E20;">School of Psychological and Brain Sciences</a> <br>
+<a href="https://coco.psych.gatech.edu/" style="color: #1B5E20;">Center of Excellence in Computational Cognition</a> <br>
 Georgia Institute of Technology, Atlanta, USA <br>
 <br clear="left">
 
