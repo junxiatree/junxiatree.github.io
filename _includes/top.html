@@ -13,10 +13,11 @@
   .nav a { display: inline-block; margin-left: 6px; padding: 3px 12px; border: 1px solid #144D27; border-radius: 16px; color: #144D27; font-size: 14px; text-decoration: none; }
   .nav a:hover { background: #144D27; color: #ffffff; }
   .nav button { margin-left: 6px; padding: 3px 4px; border: none; background: transparent; font-size: 16px; line-height: inherit; cursor: pointer; }
-  .post { margin: 0 0 35px 0; max-width: 900px; }
-  .post-title { display: inline-block; font-size: 16px; font-weight: bold; line-height: 1.2; margin-right: 8px; }
-  .post-date { display: inline-block; color: #888888; font-size: 14px; line-height: 1.2; }
-  .post-bar { width: 100px; height: 2px; background: #1B5E20; margin: 6px 0; }
+  .post { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0 0 35px 0; max-width: 900px; }
+  .post > div { order: 4; flex: 0 0 100%; }
+  .post > .post-date { order: 1; flex: 0 0 auto; min-width: 66px; color: #888888; font-size: 14px; line-height: 1.2; margin-right: 8px; }
+  .post > .post-title { order: 2; flex: 0 1 auto; font-size: 16px; font-weight: bold; line-height: 1.2; }
+  .post > .post-bar { order: 3; flex: 0 0 100px; height: 2px; background: #1B5E20; margin: 6px calc(100% - 100px) 6px 0; }
   .pub { margin: 0 0 40px 0; line-height: 1.6; }
   .pub-title { font-size: 17px; color: #D2691E; }
   .pub-title a { color: inherit !important; text-decoration: none; }
