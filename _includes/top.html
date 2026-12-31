@@ -39,18 +39,18 @@
   html.dark { min-height: 100vh; background: #33353C; }
   html.dark::before, html.dark::after, html.dark body::before { content: ""; position: fixed; z-index: -1; pointer-events: none; }
   html.dark::before, html.dark::after { top: -40vh; left: -40vw; width: 180vw; height: 180vh; }
-  html.dark::before { background: radial-gradient(ellipse 42% 38% at 34% 34%, rgba(150, 160, 184, 0.40), rgba(150, 160, 184, 0.25) 35%, rgba(150, 160, 184, 0.08) 70%, transparent), radial-gradient(ellipse 40% 36% at 68% 66%, rgba(140, 150, 172, 0.36), rgba(140, 150, 172, 0.22) 35%, rgba(140, 150, 172, 0.07) 70%, transparent); animation: flow-a 24s ease-in-out infinite alternate; }
-  html.dark::after { background: radial-gradient(ellipse 36% 40% at 64% 36%, rgba(20, 21, 25, 0.75), rgba(20, 21, 25, 0.46) 35%, rgba(20, 21, 25, 0.15) 70%, transparent), radial-gradient(ellipse 38% 34% at 36% 68%, rgba(20, 21, 25, 0.70), rgba(20, 21, 25, 0.43) 35%, rgba(20, 21, 25, 0.14) 70%, transparent); animation: flow-b 31s ease-in-out infinite alternate; }
+  html.dark::before { background: radial-gradient(ellipse 42% 38% at 34% 34%, rgba(150, 160, 184, 0.40), rgba(150, 160, 184, 0.25) 35%, rgba(150, 160, 184, 0.08) 70%, transparent), radial-gradient(ellipse 40% 36% at 68% 66%, rgba(140, 150, 172, 0.36), rgba(140, 150, 172, 0.22) 35%, rgba(140, 150, 172, 0.07) 70%, transparent); animation: flow-a 8s ease-in-out infinite alternate; }
+  html.dark::after { background: radial-gradient(ellipse 36% 40% at 64% 36%, rgba(20, 21, 25, 0.75), rgba(20, 21, 25, 0.46) 35%, rgba(20, 21, 25, 0.15) 70%, transparent), radial-gradient(ellipse 38% 34% at 36% 68%, rgba(20, 21, 25, 0.70), rgba(20, 21, 25, 0.43) 35%, rgba(20, 21, 25, 0.14) 70%, transparent); animation: flow-b 11s ease-in-out infinite alternate; }
   html.dark body::before { inset: 0; opacity: 0.10; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
-  @keyframes flow-a { from { transform: translate(-14vw, -10vh) rotate(-8deg) scale(1); } to { transform: translate(16vw, 14vh) rotate(14deg) scale(1.15); } }
-  @keyframes flow-b { from { transform: translate(14vw, 12vh) rotate(10deg) scale(1.1); } to { transform: translate(-16vw, -12vh) rotate(-12deg) scale(1); } }
+  @keyframes flow-a { from { transform: translate(-28vw, -18vh) rotate(-15deg) scale(1); } to { transform: translate(28vw, 22vh) rotate(20deg) scale(1.2); } }
+  @keyframes flow-b { from { transform: translate(26vw, 22vh) rotate(16deg) scale(1.15); } to { transform: translate(-28vw, -22vh) rotate(-18deg) scale(1); } }
   @media (prefers-reduced-motion: reduce) { html.dark::before, html.dark::after { animation: none; } }
   html.dark body, html.dark #main_content_wrap { background: transparent !important; color: #E8EBF0 !important; }
   html.dark #main_content :is(h1, h2, h3, h4, p, li) { color: #E8EBF0; }
   html.dark #main_content h2 { background: none; border-bottom: 1px dashed #7A8090; }
   html.dark #main_content h1 span, html.dark #main_content :is(h2, h4) i { background: linear-gradient(100deg, #FFFFFF 30%, #AEB4C2 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; padding-right: 0.15em; }
   html.dark #main_content a, html.dark .pub-venue, html.dark #main_content .pub-title a { color: #FFFFFF !important; border-color: #B9BECB !important; }
-  html.dark #main_content :is(p, .post, .memory-text) a:not([style*="border"]) { text-decoration: underline; text-decoration-color: #8E94A3; text-underline-offset: 3px; }
+  html.dark #main_content a { text-decoration: none; }
   html.dark #main_content .pub-links > a, html.dark .pub-links summary { color: #E8EBF0 !important; border-color: #8E94A3 !important; }
   html.dark .pub-links > a:hover, html.dark .pub-links summary:hover { background: #4A4E5A; }
   html.dark #main_content .nav a:hover { background: #E8EBF0; color: #2D2D31 !important; }
