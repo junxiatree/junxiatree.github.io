@@ -37,7 +37,7 @@
   #main_content h2 { font-size: 24px !important; }
 
   /* dark mode: flowing gray gradient, silver text */
-  html.dark { min-height: 100vh; background: #33353C; }
+  html.dark { min-height: 100vh; background: #3C3F48; }
   html.dark::before, html.dark::after, html.dark body::before { content: ""; position: fixed; z-index: -1; pointer-events: none; }
   html.dark::before, html.dark::after { top: -40vh; left: -40vw; width: 180vw; height: 180vh; }
   html.dark::before { background: radial-gradient(ellipse 42% 38% at 34% 34%, rgba(150, 160, 184, 0.40), rgba(150, 160, 184, 0.25) 35%, rgba(150, 160, 184, 0.08) 70%, transparent), radial-gradient(ellipse 40% 36% at 68% 66%, rgba(140, 150, 172, 0.36), rgba(140, 150, 172, 0.22) 35%, rgba(140, 150, 172, 0.07) 70%, transparent); animation: flow-a 8s ease-in-out infinite alternate; }
@@ -46,12 +46,15 @@
   @keyframes flow-a { from { transform: translate(-28vw, -18vh) rotate(-15deg) scale(1); } to { transform: translate(28vw, 22vh) rotate(20deg) scale(1.2); } }
   @keyframes flow-b { from { transform: translate(26vw, 22vh) rotate(16deg) scale(1.15); } to { transform: translate(-28vw, -22vh) rotate(-18deg) scale(1); } }
   @media (prefers-reduced-motion: reduce) { html.dark::before, html.dark::after { animation: none; } }
+  #silk { display: none; position: fixed; z-index: -1; top: 0; left: 0; width: 100vw; height: 100vh; pointer-events: none; }
+  html.dark.silk #silk { display: block; }
+  html.dark.silk::before, html.dark.silk::after { display: none; }
   html.dark body, html.dark #main_content_wrap { background: transparent !important; color: #E8EBF0 !important; }
   html.dark #main_content :is(h1, h2, h3, h4, p, li) { color: #E8EBF0; }
   html.dark #main_content h2 { background: none; border-bottom: 1px dashed #7A8090; }
-  html.dark #main_content :is(h1 span, h2 i, h4 i, h2:not(:has(i)), h4:not(:has(i))) { background: linear-gradient(90deg, #FFFFFF, #A9B0BF); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  html.dark #main_content :is(h1 span, h2 i, h4 i, h2:not(:has(i)), h4:not(:has(i))) { background: linear-gradient(90deg, #FFFFFF, #BCC3D0); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
   html.dark #main_content :is(h1 span, h2 i, h4 i) { padding-right: 0.15em; }
-  html.dark #main_content :is(h2, h4):not(:has(i)) { background-image: linear-gradient(90deg, #FFFFFF, #A9B0BF 200px) !important; }
+  html.dark #main_content :is(h2, h4):not(:has(i)) { background-image: linear-gradient(90deg, #FFFFFF, #BCC3D0 200px) !important; }
   html.dark #main_content a, html.dark .pub-venue, html.dark #main_content .pub-title a { color: #FFFFFF !important; border-color: #B9BECB !important; }
   html.dark #main_content a { text-decoration: none; }
   html.dark #main_content .pub-links > a, html.dark .pub-links summary { color: #E8EBF0 !important; border-color: #8E94A3 !important; }
@@ -71,6 +74,7 @@
     .memories { grid-template-columns: 1fr; }
   }
 </style>
+<canvas id="silk" aria-hidden="true"></canvas>
 <div class="nav">
   <a href="/">home</a>
   <a href="/research">research</a>
@@ -94,5 +98,79 @@
       show(dark);
       try { localStorage.setItem('mode', dark ? 'dark' : 'light'); } catch (error) {}
     });
+  })();
+</script>
+<script>
+  /* silk background for dark mode */
+  (function () {
+    var page = document.documentElement;
+    var canvas = document.getElementById('silk');
+    var gl = canvas.getContext('webgl', { alpha: false, antialias: false });
+    if (!gl) return;
+    var vertex = 'attribute vec2 p; void main() { gl_Position = vec4(p, 0.0, 1.0); }';
+    var fragment = [
+      'precision highp float;',
+      'uniform vec2 size; uniform float time;',
+      'float veil(vec2 q, float base, float width, float seed, float speed) {',
+      '  float x = q.x, t = time * speed, sum = 0.0;',
+      '  float swing = 0.25 + 0.75 * smoothstep(0.0, 1.1, x);',
+      '  for (int i = 0; i < 30; i++) {',
+      '    float v = float(i) / 29.0;',
+      '    float y = base + (v - 0.5) * width * (1.0 - 0.35 * x);',
+      '    y += swing * 0.105 * sin(5.2 * x - 1.00 * t + v * 3.6 + seed);',
+      '    y += swing * 0.055 * sin(9.1 * x - 1.55 * t - v * 5.2 + seed * 2.3);',
+      '    y += 0.030 * sin(2.3 * x - 0.45 * t + v * 7.5 + seed * 1.7);',
+      '    float d = (q.y - y) / (0.011 + 0.010 * v);',
+      '    sum += exp(-d * d) * (0.55 + 0.45 * sin(v * 3.14159));',
+      '  }',
+      '  return sum;',
+      '}',
+      'void main() {',
+      '  vec2 uv = gl_FragCoord.xy / size;',
+      '  vec2 corner = vec2(size.x / size.y, -1.0);',
+      '  vec2 along = normalize(corner);',
+      '  vec2 from = vec2(uv.x * corner.x, uv.y - 1.0);',
+      '  vec2 q = vec2(dot(from, along) / length(corner) * 1.25, dot(from, vec2(-along.y, along.x)) + 0.5);',
+      '  float light = veil(q, 0.62, 0.42, 0.4, 0.75) * 0.20;',
+      '  light += veil(q, 0.30, 0.36, 3.1, 0.60) * 0.15;',
+      '  light *= mix(1.0, 0.55, smoothstep(0.1, 1.2, q.x));',
+      '  light += 0.16 * (1.0 - uv.x) * uv.y;',
+      '  vec3 color = mix(vec3(0.235, 0.247, 0.282), vec3(0.373, 0.392, 0.447), 1.0 - exp(-light));',
+      '  color += (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - 0.5) * 0.012;',
+      '  gl_FragColor = vec4(color, 1.0);',
+      '}'
+    ].join('\n');
+    function shader(type, code) {
+      var s = gl.createShader(type);
+      gl.shaderSource(s, code);
+      gl.compileShader(s);
+      return s;
+    }
+    var program = gl.createProgram();
+    gl.attachShader(program, shader(gl.VERTEX_SHADER, vertex));
+    gl.attachShader(program, shader(gl.FRAGMENT_SHADER, fragment));
+    gl.linkProgram(program);
+    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return;
+    gl.useProgram(program);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(gl.getAttribLocation(program, 'p'), 2, gl.FLOAT, false, 0, 0);
+    var sizeAt = gl.getUniformLocation(program, 'size');
+    var timeAt = gl.getUniformLocation(program, 'time');
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var last = -1000;
+    page.classList.add('silk');
+    function draw(now) {
+      requestAnimationFrame(draw);
+      if (!page.classList.contains('dark') || now - last < 30) return;
+      last = now;
+      var w = Math.round(window.innerWidth * 0.6), h = Math.round(window.innerHeight * 0.6);
+      if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; gl.viewport(0, 0, w, h); }
+      gl.uniform2f(sizeAt, w, h);
+      gl.uniform1f(timeAt, still.matches ? 4.0 : now / 1000);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+    }
+    requestAnimationFrame(draw);
   })();
 </script>
